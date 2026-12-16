@@ -1,0 +1,106 @@
+.two-columns-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 10px;
+}
+
+.two-columns-grid>* {
+    padding: 0;
+}
+
+@media (min-width: 769px) {
+    .two-columns-grid.border-left-center div:nth-of-type(2) {
+        float: none;
+        width: auto;
+        overflow: hidden;
+        display: block;
+        padding-left: 20px;
+        margin-left: 0;
+        border-left-style: solid;
+        border-left-width: 1px;
+        border-color: #EEEEEE;
+        clear: none;
+    }
+}
+@media(max-width:767px) {
+    .two-columns-grid {
+        grid-template-columns: 1fr;
+    }
+}
+.frm_ctus .form-group textarea, .frm_ctus .form-group input {
+    width: 100%;
+    padding: 9px 20px;
+    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 24px;
+    color: #9CA3AF!important;
+    border: 1px solid #F3F4F6;
+    border-radius: 0px;
+    outline: none;
+    transition: border-color 0.3s, box-shadow 0.3s;
+    box-shadow: 0px 1px 2px 0px rgba(0, 0, 0, 0.05);
+
+
+}
+.frm_ctus .form-group textarea:focus, .frm_ctus .form-group input:focus {
+    border-color: #1AB2CA;
+    box-shadow: 0 0 5px #1AB2CA;
+}
+.form-group label {
+    padding: 0 5px;
+    margin-bottom: 6px;
+    position: relative;
+    pointer-events: none;
+    font-family: 'Inter', sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+    text-align: left;
+    color: #637381;
+}
+.frm_ctus .form-group .required {
+    color: #F36A0F;
+    font-family: 'Inter', sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+
+}
+.frm_ctus .wpcf7-not-valid-tip {
+    color: #F36A0F;
+    font-size: 12px;
+    font-weight: normal;
+    display: block;
+}
+
+.form-buttons .submit-btn {
+    color: #fff;
+    background-color: #1AB2CA;
+    padding: 12px 28px;
+    gap: 10px;
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 24px;
+    text-align: center;
+    border: 0;
+    border-radius: 0;
+    cursor: pointer;
+}
+.form-buttons .submit-btn:hover, .form-buttons .submit-btn:focus {
+    background-color: #3EB06A;
+}
+.wpcf7 form.invalid .wpcf7-response-output, 
+.wpcf7 form.unaccepted .wpcf7-response-output, 
+.wpcf7 form.payment-required .wpcf7-response-output {
+    border-color: #fff !important;
+}
+.wpcf7 form .wpcf7-response-output {
+    color: #F36A0F !important;
+    margin: 0.25em 0em !important;
+    padding: 0.2em 0em !important;
+    border:0px solid #00a0d2;
+    font-size: 12px;
+    font-weight: normal;
+}

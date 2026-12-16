@@ -1,0 +1,14 @@
+/*
+Theme Name:   Jabooda Theme
+Theme URI:    https://jabooda.com
+Author:       Pixel Commerce Studio
+Description:  Classic WordPress theme for Jabooda Inc., built with Bootstrap 5.3. No page builder required: the homepage content is managed from the "isHomePage" template fields in the page editor, and site-wide settings live under Appearance → Jabooda Settings.
+Version:      1.0.0
+Requires at least: 6.0
+Requires PHP: 7.4
+License:      GPLv2 or later
+License URI:  https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain:  jabooda
+*/
+
+/* Main styles live in assets/css/theme.css */

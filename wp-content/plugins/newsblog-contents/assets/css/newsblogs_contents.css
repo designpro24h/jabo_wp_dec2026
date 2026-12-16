@@ -1,0 +1,314 @@
+.block-content {
+	margin: 0 auto;
+	padding:0;
+	overflow: hidden;
+	text-align: center;
+}
+.slider-blog {
+	display: flex;
+
+}
+
+.slider-blog .block--item {
+	display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%; 
+    /* background-color: #fff; 
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); */
+    overflow: hidden;
+    transition: top 0.3s ease-in-out;
+	cursor: pointer;
+	
+}
+
+.block--thumbnail {
+	display: block;
+	position: relative;
+    overflow: hidden;
+	height: 195px;
+    object-fit: cover;
+    object-position: center center;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    transition: all 0.3s ease-out;
+}
+.slider-blog .block-wrp-content {
+	flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+	/* background-color: #FFF; */
+	padding:24px 0px;
+	color:#000;
+	text-align: left;
+}
+h2.block-hdg--title {
+	font-family: Poppins;
+font-size: 20px;
+font-weight: 700;
+line-height: 26px;
+text-align: left;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+
+	
+}
+.slider-blog button.block--link {
+	padding-left: 0;
+	background-color: #FFFFFF;
+    font-family: "Poppins", Sans-serif;
+	text-transform: uppercase;
+	font-size: 16px;
+	font-weight: 700;
+	line-height: 22px;
+	text-align: left!important;
+	color:#000;
+	border:0;
+
+	
+}
+.block-content button.block-loadmore {
+	padding:12px 20px;
+	margin: 20px auto;
+	background-color: #FFF;
+    font-family: "Poppins", Sans-serif;
+	text-transform: uppercase;
+	font-size: 16px;
+	font-weight: 700;
+	line-height: 22px;
+	text-align: center;
+	color:#000;
+	border:0;
+}
+.block-content button.block-loadmore i{
+	margin-left: 6px;
+}
+.block-content button.block-loadmore:focus,
+.block-content button.block-loadmore:hover,
+.slider-blog button.block--link:hover,.slider-blog button.block--link:focus{
+	color: #D2B48E;
+}
+.slider-blog .block-desc-short {
+	color:#637381;
+	font-family: "Poppins", Sans-serif;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+	text-align: left;
+}
+.slider-blog h2.block-hdg--title
+{
+	white-space: normal !important;
+    overflow: hidden !important;
+    text-overflow: ellipsis !important;
+    display: -webkit-box !important;
+    -webkit-line-clamp: 2 !important;
+    -webkit-box-orient: vertical !important;
+    max-width: 145ch !important;
+}
+
+.slider-blog .block-desc-short
+{
+	white-space: normal !important;
+    overflow: hidden !important;
+    text-overflow: ellipsis !important;
+    display: -webkit-box !important;
+    -webkit-line-clamp: 4 !important;
+    -webkit-box-orient: vertical !important;
+    max-width: 145ch !important;
+}
+@media only screen and (width: 768px) and (height: 1024px) and (orientation:portrait) {
+	.slider-blog  {
+		display: grid;
+		grid-gap: 20px;
+		grid-template-columns: 1fr 1fr;
+	}
+	.block--thumbnail {
+		height: 195px;
+	}
+	
+}
+@media only screen 
+	and (min-device-width: 768px) 
+	and (max-device-width: 1024px) 
+	and (-webkit-min-device-pixel-ratio: 2) {
+	.slider-blog  {
+		
+	}
+	.block--thumbnail {
+		height: 240px;
+	}
+	
+
+}
+
+
+@media (max-width: 768px) {
+    .slider-blog {
+        /* grid-template-columns: 1fr;
+        grid-template-rows: 1fr; */
+    }
+	.slider-blog .block-wrp-content {
+		padding:20px 0px 0px;
+	}
+	.block--thumbnail {
+		height: 195px;
+	}
+	.slider-blog h2.block-hdg--title {
+        font-size: 18px;
+        font-weight: 700;
+        line-height: 26px;
+        text-align: left;
+	}
+	.slider-blog .block-desc-short{
+		color: #637381;
+		font-size: 16px;
+        font-weight: 400;
+        line-height: 24px;
+	}
+	.slider-blog .block--link{
+		font-size: 16px;
+		font-weight: 700;
+		line-height: 22px;
+	}
+}
+
+.slider-blog .slick-slide {
+	margin: 0 16px;
+  }
+.slider-blog .slick-list {
+margin: 0 -16px;
+}
+.slider-blog [type=button] ,.slider-blog  [type=button],.slider-blog button
+{
+	border: 0px solid #fff!important;
+    font-size: 0;
+    line-height: 0;
+    position: absolute;
+    top: 50%;
+    display: block;
+    width: 18px;
+    height: 26px;
+    padding: 0;
+    -webkit-transform: translate(0,-50%);
+    -ms-transform: translate(0,-50%);
+    transform: translate(0,-50%);
+    cursor: pointer;
+    color: transparent;
+    border: none;
+    outline: 0;
+  border-radius: 0;
+
+}
+.slider-blog [type=button]:focus,.slider-blog  [type=button]:hover,.slider-blog  [type=submit]:focus,.slider-blog  [type=submit]:hover, .slider-blog  button:focus,.slider-blog button:hover {
+background-color: transparent;
+}
+.slick-prev, .slick-next {
+    top:auto;
+    bottom: 0;
+    z-index: 10;
+}
+.slick-next {
+    right: 0;
+}
+.slick-prev {
+    left: 0;
+}
+
+.slick-prev:hover, .slick-next:hover {
+  opacity:0.5;
+}
+.btn-wrap {
+    position: relative;
+    display: block;
+    z-index: 10;
+    pointer-events: auto;
+    margin: 0 auto;
+    text-align: center;
+}
+@media (max-width:768px) {
+	.btn-wrap {
+	display: none;
+	}
+}
+.prev-btn, .next-btn {
+	width: 40px;
+	height: 40px;
+	gap: 0px;
+	opacity: 0px;
+	background: #FFFFFF;
+	box-shadow: 0px 0px 8px 0px #00000026;
+	border-radius: 50%;
+	
+}
+.btn-custom {
+	position: relative;
+	display: inline-block;
+	background-color: #ddd;
+	border: none;
+	padding: 10px 20px;
+	border-radius: 5px;
+	margin: 10px;
+	font-size: 18px;
+	font-weight: 600;
+	transition: all 0.5s; 
+	z-index: 1;
+	line-height: 0;
+	display: inline-block;
+	color: #fff;
+	background-color: rgba(255, 255, 255, 0.1);
+	width: 40px;
+	height: 40px;
+	border-radius: 50%;
+	cursor: pointer;
+	user-select: none; 
+	transition: 0.3s ease-in-out;
+}
+.btn-custom.slick-disabled {
+	opacity: 0.6;
+}
+.prev-btn:before, .next-btn:before
+{
+	position: absolute;
+    top: 50%;
+    left: 50%;
+    -webkit-transform: translate(-50%, -50%);
+    transform: translate(-50%, -50%);
+}
+.prev-btn:before {
+	
+    background-image: url('../img/chevron-left.svg');
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: 24px 24px;
+    display: inline-block;
+    width: 24px; 
+    height: 24px;
+    content:"";
+}
+
+.next-btn:before {
+    background-image: url('../img/chevron-right.svg');
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: 24px 24px;
+    display: inline-block;
+    width: 24px; 
+    height: 24px;
+    content:"";
+}
+
+.slider-blog .slick-dots li button:before {
+    font-size: 12px;
+	color: #000;
+	opacity: 0.5;
+    
+}
+
+.slider-blog .slick-dots li.slick-active button:before {
+    opacity: 1;
+    color: #C4A871
+}
+

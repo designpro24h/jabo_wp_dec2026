@@ -1,0 +1,165 @@
+
+    .pricing-wrapper {
+      max-width: 7150px;
+      margin: 0px auto;
+      overflow: hidden;
+    }
+    .pricing-wrapper .item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 24px 30px;
+      margin-top: 24px;
+      margin-bottom: 24px;
+      background-color: #fff;
+      border-radius: 2px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+    
+    .pricing-wrapper .item:last-child {
+      border-bottom: none;
+      margin-bottom: 0px!important;
+    }
+  
+    .pricing-wrapper .item >.title-hg {
+      margin: 0;
+      font-family: "Poppins", Sans-serif;
+      font-size: 18px;
+      font-weight: 700!important;
+      line-height: 26px;
+      text-align: left;
+      font-weight: normal;
+      display: flex;
+      align-items: center;
+    }
+    .pricing-wrapper .item .title-hg img {
+      margin-right: 10px;
+      width: 36px;
+      height: 36px;
+    }
+    .pricing-wrapper .right-section {
+      display: flex;
+      align-items: center;
+      margin-left: auto;
+    }
+    .pricing-wrapper .price {
+        margin-right: 32px;
+        font-family: "Poppins", Sans-serif;
+        font-size: 14px;
+        font-weight: 500;
+        line-height: 22px;
+        text-align: left;
+        color:#637381;
+    }
+    .pricing-wrapper .price span {
+        color: #b79e56;
+        font-family: "Poppins", Sans-serif;
+        font-size: 16px;
+        font-weight: 600;
+        line-height: 24px;
+        text-align: left;
+    }
+    .pricing-wrapper .arrow {
+        width: 20px;
+        height: 20px;
+        display: inline-block;
+        background-image: url('../images/icon_off_svg.svg');
+        background-size: cover;
+        
+    }
+    
+    .pricing-wrapper .arrow.open {
+        background-image: url('../images/icon_open_svg.svg');
+        
+    }
+    .pricing-wrapper .content {
+      display: none;
+      color:#6B7280;
+      padding: 24px 32px;
+      background-color: #fff;
+      font-family: "Poppins", Sans-serif;
+      font-size: 16px;
+      font-weight: 400;
+      line-height: 24px;
+      text-align: left;
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.3s ease, padding 0.3s ease; 
+    }
+    .pricing-wrapper .content.show {
+      position: relative;
+      display: block;
+       max-height: 300px; 
+       height: auto;
+      margin-top: -30px;
+      padding: 0px 32px 24px;
+    }
+  /* Media Query cho Mobile và Tablet */
+@media (max-width: 768px) {
+    .pricing-wrapper .item {
+      flex-direction: column; 
+      align-items: flex-start;
+    }
+    .pricing-wrapper .item:first-child{
+        margin-top: 0px!important;
+    }
+  
+    .pricing-wrapper .item .title-hg {
+      font-size: 16px; 
+      margin-bottom: 8px;
+    }
+  
+    .pricing-wrapper .price {
+      font-size: 14px; 
+      margin-bottom: 8px;
+    }
+  
+    .pricing-wrapper .right-section {
+        justify-content: space-between;
+        margin-top: 0px;
+        height: 0;
+        line-height: 0;
+        align-items: start;
+        width: 100%;
+    }
+  
+    .pricing-wrapper .arrow {
+      margin-top: -33px;
+    }
+    .pricing-wrapper .content.show {
+        margin-top: -45px;
+    }
+   
+  }
+  
+  /* Media Query cho Mobile nhỏ hơn 480px */
+  @media (max-width: 480px) {
+    .pricing-wrapper .item {
+        padding: 24px 15px;
+    }
+  
+    .pricing-wrapper .title-hg {
+        font-size: 16px;
+        font-weight: 700;
+        line-height: 24px;
+        text-align: left;
+    }
+    .pricing-wrapper .content {
+        font-size: 14px;
+        line-height: 22px;
+    }
+    .pricing-wrapper .price {
+        font-size: 14px;
+        font-weight: 500;
+        line-height: 22px;
+    }
+    .pricing-wrapper .content ul li {
+        font-size: 14px;
+        line-height: 22px;
+        font-family: "Poppins", Sans-serif;
+    }
+  }
+  @media (max-width: 400px) {
+    .pricing-wrapper .item .title-hg { font-size: 14px; } 
+  }

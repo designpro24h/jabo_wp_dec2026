@@ -1,0 +1,1 @@
+=== Category Project Showcase - A WordPress Plugin to Display Projects in Various Layouts ===
